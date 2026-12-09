@@ -1,20 +1,20 @@
 {
-  "name": "qbittorrent_api",
-  "package": "qbittorrent-api",
-  "version": "1.0.0",
-  "title": "مكتبة qbittorrent_api — مكتبة qbittorrentapi للغة APL للغة APL",
-  "description": "مكتبة qbittorrentapi للغة APL. كلمات عربية للغة APL تلف حزمة qbittorrentapi.",
-  "entry": "qbittorrent_api_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "qbittorrent-api"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "qbittorrent_api"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-qbittorrent_api"
+ "name": "qbittorrent_api",
+ "package": "qbittorrent-api",
+ "version": "1.0.0",
+ "title": "مكتبة qbittorrent_api للغة APL",
+ "description": "مكتبة qbittorrentapi للغة APL. كلمات عربية للغة APL تلف حزمة qbittorrentapi.",
+ "entry": "qbittorrent_api_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "qbittorrent-api"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "qbittorrent_api"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-qbittorrent_api"
 }
